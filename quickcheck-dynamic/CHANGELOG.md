@@ -7,6 +7,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 As a minor extension, we also keep a semantic version for the `UNRELEASED`
 changes.
 
+## 4.0.1.1 - 2026-11-16 (byteally fork)
+
+* Export `runDL` from `Test.QuickCheck.DynamicLogic`: the formula a `DL`
+  program denotes, so a client can walk it (with the `Internal` module), e.g.
+  to replay a recorded test case against the program as it is now.
+
 ## 4.0.1 - 2025-07-14
 
 * Added support for `Quickcheck-2.16`.
