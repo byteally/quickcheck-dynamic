@@ -7,6 +7,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 As a minor extension, we also keep a semantic version for the `UNRELEASED`
 changes.
 
+## 4.0.1 - 2025-07-14
+
+* Added support for `Quickcheck-2.16`.
+
 ## 4.0.0 - 2025-03-12
 
 * **BREAKING**: Removed `Realized`
