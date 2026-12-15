@@ -7,6 +7,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 As a minor extension, we also keep a semantic version for the `UNRELEASED`
 changes.
 
+## 4.0.1.2 - 2026-12-10 (byteally fork)
+
+* Export `runSteps` from `Test.QuickCheck.StateModel`: `runActions`' own loop,
+  given the state and the environment to start from. A client that keeps both
+  between calls can play a test one step at a time (each call with one step),
+  e.g. to wait for a person before the next one.
+
 ## 4.0.1.1 - 2026-11-16 (byteally fork)
 
 * Export `runDL` from `Test.QuickCheck.DynamicLogic`: the formula a `DL`

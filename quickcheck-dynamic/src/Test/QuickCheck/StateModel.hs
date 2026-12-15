@@ -32,6 +32,7 @@ module Test.QuickCheck.StateModel (
   counterexamplePost,
   stateAfter,
   runActions,
+  runSteps,
   lookUpVar,
   lookUpVarMaybe,
   viewAtType,
